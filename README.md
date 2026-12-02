@@ -42,17 +42,17 @@ pip install -r requirements.txt
 
 Finally, if you want to exit virtual environment, you have to use command `deactivate`.
 
-TODO: Revisar llibreries que faig servir en l'anàlisi de dades per afegir o modificar d'aquí.
-
 For the data analysis, you have to install anaconda (I suggest MiniConda version because you have the control 
 of packages installed on your pc) (https://www.anaconda.com/download) and install jupyter notebook. Then, you might
 need to install some packages using `conda install <package_name>`. The packages necessary to run the analysis are:
 * pandas
 * numpy
+* scipy
+* statsmodels
 * matplotlib
 * seaborn
 * scikit-learn
-* scipy
+* unicodedata
 
 5. Install ollama for reverse calculation of extra sugar using AI (ollama / llama3.2)
 
@@ -68,7 +68,7 @@ After the download on the first time, then the port 11434 is exposed and it enab
 * `csv/`: The idea of this folder is to save final dataset to analyze in the step of data analysis.
 * `data-analysis/`: Folder that contains files related to data analysis.
   * `TFM-fferretar-data-analysis.ipynb`: Interactive python notebook with data analysis integrated with Kaggle platform.
-  * TODO: aqui si genero l'html, posar-lo aqui tmb.
+  * `TFM-fferretar-data-analysis.html`: Interactive python notebook exported as HTML.
 * `db/`: In this folder, the project which is abled to retrieve information from online supermarket, save the data in
 sqlite database. The structure of this database can be seen in `create_db_table_statement.sql` file. The sqlite
 database is `grocery-scraper-results.db` folder. Also, you can see another file called `queries_debug.sql`. This file
