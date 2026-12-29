@@ -1,4 +1,4 @@
-# The healthiness and sustainability of food promotions in a Spanish online supermarket
+# The healthiness and environmental sustainability of food promotions in a Spanish online supermarket
 
 ## Brief resume of the project
 
